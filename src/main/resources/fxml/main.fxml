@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.prandini.cosmomatrix.controller.MainController">
+    
+    <top>
+        <VBox>
+            <HBox styleClass="header" alignment="CENTER_LEFT">
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="🛰️ COSMOMATRIX" styleClass="title"/>
+                    <Label text="Space Data Hub" style="-fx-text-fill: #9C6BFF; -fx-font-size: 12px; -fx-font-weight: 500; -fx-letter-spacing: 2px;"/>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="statusLabel" text="⚡ SISTEMA ONLINE" styleClass="status"/>
+            </HBox>
+        </VBox>
+    </top>
+    
+    <center>
+        <TabPane fx:id="mainTabPane" tabClosingPolicy="UNAVAILABLE">
+            
+            <Tab text="📊 Dashboard">
+                <VBox spacing="20" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🔄 Atualizar Dashboard" onAction="#loadDashboard" styleClass="load-button"/>
+                        <Label fx:id="dashboardStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="dashboardContainer" spacing="20"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="🚀 SpaceX Launches">
+                <VBox spacing="15" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🔄 Carregar Lançamentos" onAction="#loadSpaceXLaunches" styleClass="load-button"/>
+                        <Label fx:id="spacexStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="spacexContainer" spacing="15"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="🌌 NASA APOD">
+                <VBox spacing="20" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🖼️ Carregar Imagem do Dia" onAction="#loadApod" styleClass="load-button"/>
+                        <Label fx:id="apodStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="apodContainer" spacing="15" alignment="TOP_CENTER"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="🔴 Mars Rover Photos">
+                <VBox spacing="15" styleClass="tab-content">
+                    <HBox spacing="12" alignment="CENTER_LEFT">
+                        <Label text="🔴 Rover:" styleClass="detail-label"/>
+                        <ComboBox fx:id="roverComboBox" prefWidth="140"/>
+                        <Label text="☀️ Sol:" styleClass="detail-label"/>
+                        <TextField fx:id="solTextField" prefWidth="100" text="100" promptText="Dia marciano"/>
+                        <Button text="🔍 Buscar Fotos" onAction="#loadMarsPhotos" styleClass="load-button"/>
+                        <Label fx:id="marsStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <FlowPane fx:id="marsPhotosContainer" hgap="15" vgap="15"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="🇨🇳 Missões Chinesas">
+                <VBox spacing="15" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🛰️ Carregar Missões" onAction="#loadCnsaMissions" styleClass="load-button"/>
+                        <Label fx:id="cnsaStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="cnsaContainer" spacing="15"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="☄️ Asteroides (NEO)">
+                <VBox spacing="15" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🔍 Buscar Asteroides Hoje" onAction="#loadNeoToday" styleClass="load-button"/>
+                        <Button text="📅 Buscar Esta Semana" onAction="#loadNeoWeek" styleClass="load-button"/>
+                        <Label fx:id="neoStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="neoContainer" spacing="15"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+            <Tab text="🌍 ISS Location">
+                <VBox spacing="20" styleClass="tab-content">
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <Button text="🛰️ Buscar Localização ISS" onAction="#loadIssLocation" styleClass="load-button"/>
+                        <Label fx:id="issStatusLabel" text="" styleClass="status-label"/>
+                    </HBox>
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <VBox fx:id="issContainer" spacing="15" alignment="TOP_CENTER"/>
+                    </ScrollPane>
+                </VBox>
+            </Tab>
+            
+        </TabPane>
+    </center>
+    
+</BorderPane>
+

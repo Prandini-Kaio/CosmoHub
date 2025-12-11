@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Cosmomatrix",
+            "request": "launch",
+            "mainClass": "br.prandini.cosmomatrix.Main",
+            "vmArgs": "--module-path /usr/lib/jvm/javafx-sdk-17.0.2/lib --add-modules javafx.controls,javafx.fxml",
+            "projectName": "cosmomatrix"
+        }
+    ]
+}
+

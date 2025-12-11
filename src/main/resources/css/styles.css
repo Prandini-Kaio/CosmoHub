@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap');
+
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Roboto", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #0A0F1A;
+}
+
+.header {
+    -fx-background-color: linear-gradient(to bottom, #0A0F1A, #111720);
+    -fx-padding: 25px 30px;
+    -fx-border-color: #00D1FF;
+    -fx-border-width: 0 0 1 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.3), 20, 0, 0, 0);
+}
+
+.title {
+    -fx-text-fill: #00D1FF;
+    -fx-font-family: "Orbitron", sans-serif;
+    -fx-font-size: 36px;
+    -fx-font-weight: 900;
+    -fx-letter-spacing: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.8), 15, 0, 0, 0);
+}
+
+.status {
+    -fx-text-fill: #9C6BFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-background-color: rgba(106, 75, 255, 0.15);
+    -fx-background-radius: 20px;
+    -fx-border-color: #6A4BFF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-padding: 8px 18px;
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.4), 10, 0, 0, 0);
+}
+
+.tab-pane {
+    -fx-background-color: #0A0F1A;
+    -fx-tab-min-width: 150px;
+    -fx-tab-min-height: 45px;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6B7280;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 25px;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.tab:hover {
+    -fx-text-fill: #00D1FF;
+    -fx-background-color: rgba(0, 209, 255, 0.1);
+}
+
+.tab:selected {
+    -fx-background-color: rgba(0, 209, 255, 0.15);
+    -fx-text-fill: #00D1FF;
+    -fx-border-color: #00D1FF;
+    -fx-border-width: 0 0 2 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.5), 10, 0, 0, 0);
+}
+
+.tab-content {
+    -fx-padding: 25px;
+    -fx-background-color: #0A0F1A;
+}
+
+.load-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #00D1FF;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 28px;
+    -fx-cursor: hand;
+    -fx-background-radius: 25px;
+    -fx-border-color: #00D1FF;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.6), 15, 0, 0, 0);
+}
+
+.load-button:hover {
+    -fx-background-color: rgba(0, 209, 255, 0.15);
+    -fx-text-fill: #2AAFFF;
+    -fx-border-color: #2AAFFF;
+    -fx-effect: dropshadow(gaussian, rgba(42, 175, 255, 0.8), 20, 0, 0, 0);
+}
+
+.load-button:pressed {
+    -fx-background-color: rgba(0, 209, 255, 0.25);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.launch-card, .mission-card {
+    -fx-background-color: rgba(17, 23, 32, 0.7);
+    -fx-background-radius: 20px;
+    -fx-border-color: #00D1FF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-padding: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.2), 20, 0, 0, 0);
+}
+
+.launch-card:hover, .mission-card:hover {
+    -fx-border-color: #2AAFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.4), 25, 0, 0, 2);
+    -fx-translate-y: -3px;
+}
+
+.launch-name, .mission-name {
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #E5F7FF;
+    -fx-font-family: "Orbitron", sans-serif;
+    -fx-letter-spacing: 1px;
+    -fx-padding: 0 0 12px 0;
+}
+
+.launch-detail, .mission-detail {
+    -fx-text-fill: #9CA3AF;
+    -fx-font-size: 13px;
+    -fx-padding: 4px 0;
+    -fx-line-spacing: 4px;
+}
+
+.detail-label {
+    -fx-text-fill: #6A4BFF;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+    -fx-letter-spacing: 0.5px;
+}
+
+.detail-value {
+    -fx-text-fill: #E5F7FF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+}
+
+.apod-card {
+    -fx-background-color: rgba(17, 23, 32, 0.7);
+    -fx-background-radius: 24px;
+    -fx-border-color: #6A4BFF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 24px;
+    -fx-padding: 30px;
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.3), 25, 0, 0, 0);
+}
+
+.apod-card:hover {
+    -fx-border-color: #9C6BFF;
+    -fx-effect: dropshadow(gaussian, rgba(156, 107, 255, 0.5), 30, 0, 0, 2);
+}
+
+.apod-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #E5F7FF;
+    -fx-font-family: "Orbitron", sans-serif;
+    -fx-wrap-text: true;
+    -fx-letter-spacing: 1px;
+    -fx-padding: 0 0 15px 0;
+    -fx-line-spacing: 6px;
+}
+
+.apod-explanation {
+    -fx-text-fill: #D1D5DB;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-line-spacing: 6px;
+    -fx-padding: 15px 0;
+}
+
+.apod-date {
+    -fx-text-fill: #9C6BFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-letter-spacing: 1px;
+    -fx-padding: 10px 0;
+}
+
+.photo-card {
+    -fx-background-color: rgba(17, 23, 32, 0.7);
+    -fx-background-radius: 16px;
+    -fx-border-color: #6A4BFF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.2), 15, 0, 0, 0);
+}
+
+.photo-card:hover {
+    -fx-border-color: #00D1FF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.4), 20, 0, 0, 2);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.photo-info {
+    -fx-font-size: 12px;
+    -fx-text-fill: #9CA3AF;
+    -fx-padding: 6px 0;
+}
+
+.info-section {
+    -fx-background-color: rgba(10, 15, 26, 0.6);
+    -fx-background-radius: 12px;
+    -fx-border-color: rgba(0, 209, 255, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+.status-badge {
+    -fx-background-color: rgba(16, 185, 129, 0.2);
+    -fx-text-fill: #10B981;
+    -fx-font-weight: 600;
+    -fx-font-size: 11px;
+    -fx-padding: 6px 14px;
+    -fx-background-radius: 15px;
+    -fx-border-color: #10B981;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-letter-spacing: 0.5px;
+}
+
+.status-badge-warning {
+    -fx-background-color: rgba(245, 158, 11, 0.2);
+    -fx-text-fill: #F59E0B;
+    -fx-border-color: #F59E0B;
+}
+
+.status-badge-error {
+    -fx-background-color: rgba(239, 68, 68, 0.2);
+    -fx-text-fill: #EF4444;
+    -fx-border-color: #EF4444;
+}
+
+.status-label {
+    -fx-text-fill: #9CA3AF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+}
+
+.success-label {
+    -fx-text-fill: #10B981;
+    -fx-font-weight: 600;
+    -fx-effect: dropshadow(gaussian, rgba(16, 185, 129, 0.5), 8, 0, 0, 0);
+}
+
+.error-label {
+    -fx-text-fill: #EF4444;
+    -fx-font-weight: 600;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.5), 8, 0, 0, 0);
+}
+
+.combo-box, .text-field {
+    -fx-background-color: rgba(17, 23, 32, 0.8);
+    -fx-text-fill: #E5F7FF;
+    -fx-border-color: #6A4BFF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+}
+
+.combo-box:hover, .text-field:hover {
+    -fx-border-color: #9C6BFF;
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.3), 10, 0, 0, 0);
+}
+
+.combo-box:focused, .text-field:focused {
+    -fx-border-color: #00D1FF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.5), 15, 0, 0, 0);
+}
+
+.text-field .prompt-text {
+    -fx-text-fill: #6B7280;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: rgba(17, 23, 32, 0.5);
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #6A4BFF;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #9C6BFF;
+    -fx-effect: dropshadow(gaussian, rgba(156, 107, 255, 0.6), 8, 0, 0, 0);
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+}
+
+.label {
+    -fx-text-fill: #E5F7FF;
+}
+
+.icon-large {
+    -fx-font-size: 32px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.6), 10, 0, 0, 0);
+}
+
+.icon-medium {
+    -fx-font-size: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.5), 8, 0, 0, 0);
+}
+
+.info-row {
+    -fx-spacing: 12px;
+    -fx-alignment: center-left;
+}
+
+.glow-blue {
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 255, 0.6), 15, 0, 0, 0);
+}
+
+.glow-purple {
+    -fx-effect: dropshadow(gaussian, rgba(106, 75, 255, 0.6), 15, 0, 0, 0);
+}
