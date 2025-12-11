@@ -440,7 +440,9 @@ A interface utiliza um tema futurista inspirado em interfaces de controle espaci
 
 ## 👥 EQUIPE
 
-- **Membros:** [Listar membros da equipe aqui]
+- **Membros:**
+- Kaio Prandini
+- Matheus Jonas
 
 ---
 
